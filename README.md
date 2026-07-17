@@ -1,7 +1,11 @@
-# screenshot
+# Screenshot
 `pip install -r requirements.txt`
+
 `playwright install chromium` 
+
 `python capturas.py base`
-Deploy
+
+### Deploy
 `python capturas.py actual`
+
 `python comparar.py`
