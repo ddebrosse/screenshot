@@ -1,12 +1,12 @@
-https://www.miteco.gob.es/
-https://www.prtr.miteco.gob.es/
-https://intranet.miteco.es
-https://www.cadc-albufeira.eu/
-https://www.lariocc.es/
-https://www.revistaambienta.es/es.html
-https://www.transicionjusta.gob.es/es.html
-https://intranet.transicionjusta.gob.es/
-https://sede.transicionjusta.gob.es/es.html
-https://www.datosabiertos.miteco.gob.es/es.html
-https://www.imaginatrabajaraqui.gob.es/
-https://perfilambiental.miteco.gob.es/
+MITECO,https://www.miteco.gob.es/
+PRTR,https://www.prtr.miteco.gob.es/
+INTRANET,https://intranet.miteco.es/
+CONVENIO ALBUFEIRA,https://www.cadc-albufeira.eu/
+LARIOCC,https://www.lariocc.es/
+REVISTAAMBIENTA,https://www.revistaambienta.es/es.html
+ITJ,https://www.transicionjusta.gob.es/es.html
+INTRANETITJ,https://intranet.transicionjusta.gob.es/
+SEDEITJ,https://sede.transicionjusta.gob.es/es.html
+DATOSABIERTOS,https://www.datosabiertos.miteco.gob.es/es.html
+RRHH,https://www.imaginatrabajaraqui.gob.es/
+PERFILAMBIENTAL,https://perfilambiental.miteco.gob.es/
